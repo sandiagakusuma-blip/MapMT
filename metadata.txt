@@ -4,8 +4,8 @@ qgisMinimumVersion=3.22
 qgisMaximumVersion=3.99
 description=MapMT - Magnetotelluric Data Analysis & Modelling (QC, Survey Line Mapping, 1D/2D Occam Inversion, Clipped 3D Interpolation, 3D NLCG Inversion & GeoTIFF Depth Slices)
 version=2.9.0
-author=MapMT Geophysics Team
-email=support@mapmt.geophysics.org
+author= Sandiaga Kusuma archindo-geointelligence
+email= sandiagakusuma@gmail.com
 about=MapMT (Window Title: MapMT - Magnetotelluric Data Analysis & Modelling) provides a multi-tabbed QGIS dialog where each processing step runs independently:
     • RAW to EDI — Raw Phoenix / EDI preprocessing, despiking, smoothing, Static Shift, integrated QC Plots (Raw vs. Smoothed, Phase Tensor, Static Shift) & traffic-light field quality MT station map (Good / Check / Re-record)
     • Profile Lines — Bend- & far-point-tolerant survey line detection & 2D QGIS line survey visualization
