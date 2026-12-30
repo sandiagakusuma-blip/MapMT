@@ -13,8 +13,8 @@ about=MapMT (Window Title: MapMT - Magnetotelluric Data Analysis & Modelling) pr
     • 2D Inversion — Skin-depth limited 2D LCI Occam Inversion (user-defined Maximum Iteration Step) with continuous 3D vertical fence curtains
     • 3D Interpolation — 3D Resistivity Interpolation automatically clipped by Minimum Bounding Geometry & Convex Hull + GeoTIFF (.tif) depth-slice rasters
     • 3D NLCG Inversion — Iterative 3D Nonlinear Conjugate Gradient inversion (auto-clipped by MBG & Convex Hull) + GeoTIFF (.tif) depth-slice rasters & .rho viewer
-tracker=https://github.com/mapmt/qgis-mapmt/issues
-repository=https://github.com/mapmt/qgis-mapmt
+tracker=https://github.com/sandiagakusuma-blip/MapMT/issues
+repository=https://github.com/sandiagakusuma-blip/MapMT
 hasProcessingProvider=no
 tags=geophysics,magnetotelluric,MT,inversion,3D,ModEM,GeoTIFF,Phoenix,EDI,subsurface,resistivity
 homepage=https://github.com/mapmt/qgis-mapmt
