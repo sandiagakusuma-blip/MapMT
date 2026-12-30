@@ -1,42 +1,15 @@
-<img width="1920" height="1080" alt="Inverse-Path Distance Weighting (5)" src="https://github.com/user-attachments/assets/3088a15f-da3b-409f-bb96-725779d0dcc6" />
+# MapMT (`MapMT - Magnetotelluric Data Analysis & Modelling`)
 
+**MapMT** registers a clean **`MapMT`** toolbar button in QGIS opening the **`MapMT - Magnetotelluric Data Analysis & Modelling`** multi-tabbed dialog, with standard 2D QGIS map visualization for station/survey layout, **GeoTIFF (`.tif`) depth-slice rasters**, and direct **QGIS 3D Map View** visualization for 1D, 2D, and 3D subsurface resistivity models.
 
-# MapMT
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. 
+## Installation
+1. **From ZIP (Recommended)**: Open **QGIS → Plugins → Manage and Install Plugins… → Install from ZIP**, select `MapMT.zip`, and click **Install Plugin**.
+2. **One-Click Script**: Run `install_to_qgis.bat` to copy `MapMT/` directly to `%APPDATA%\QGIS\QGIS3\profiles\default\python\plugins\MapMT`, then enable **MapMT** in the Plugin Manager.
 
-The MapMT offers :
-
-1. Automated RAW data to EDI, Automated Smoothing and Data QC (tested by using PHOENIX equipment data)
-2. Automated Line Survey detection (to become an input for 2D inversion)
-3. 1D Inversion (Occam), with 3D borehole 1D visualization
-4. 2D Inversion (Occam), with 3D fence visualization
-5. 3D interpolation (RBF) based on 1D inversion result (and/or) 2D inversion Result with depth slicing feature export as tiff
-6. 3D Simplified NLCG Inversion, with 3D visualization, and also slicing depth feature export as .tiff
-
-# RAW DATA TO EDI FILES (Preprocessing steps)
-Automated RAW data to EDI, Automated Smoothing and Data QC  
-<img width="960" height="540" alt="Untitled presentation" src="https://github.com/user-attachments/assets/09e8b5c2-8fcb-4b8b-b5c2-b74f8cefa389" />
-<img width="960" height="540" alt="Untitled presentation (2)" src="https://github.com/user-attachments/assets/b4ee47cf-ddd9-4070-b2d1-1140f72e225a" />
-<img width="960" height="540" alt="Untitled presentation (3)" src="https://github.com/user-attachments/assets/1f96b6e5-d3ee-48b8-91bd-35b9e45d0771" />
-<img width="960" height="540" alt="Untitled presentation (4)" src="https://github.com/user-attachments/assets/b07dea4d-4f8d-4ea6-88ce-3c06f53493b6" />
-
-# Profile Lines Detection
-Profile line survey automated detection as an input for 2D Inversion modelling. 
-<img width="960" height="540" alt="Untitled presentation (7)" src="https://github.com/user-attachments/assets/8cd82750-79d8-42ad-8a9b-8804fe1e3a4b" />
-
-# 1D Inversion Modelling 
-1D inversion using  Occam Inversion try to find the smoothest layered resistivity model beneath each station that fits the observed MT sounding data.
-<img width="960" height="540" alt="Untitled presentation (5)" src="https://github.com/user-attachments/assets/9fbef179-1ac4-4369-81de-f1c98562f946" />
-<img width="960" height="540" alt="Untitled presentation (6)" src="https://github.com/user-attachments/assets/332cb4fb-067d-4c8a-b4b8-e7eef1048bd6" />
-
-# 2D Inversion Modelling
-2D LCI Occam Inversion simultaneously inverts all stations along a profile line with vertical and horizontal smoothness constraints to produce a fast, continuous 2D subsurface resistivity section.
-<img width="960" height="540" alt="Untitled presentation (8)" src="https://github.com/user-attachments/assets/c176fa2a-35a0-42c9-8310-d7fd0e992345" />
-
-# 3D NLCG Inversion Modelling 
-3D NLCG (Nonlinear Conjugate Gradient) Inversion starts with a uniform 3D block of rock (initial model) and repeatedly adjusts the resistivity of every 3D cell or grid using gradient-based optimization and 3D covariance smoothing (horizontal and vertical) until the predicted MT responses match the field observations down to the target RMS misfit
-<img width="960" height="540" alt="MapMT (2)" src="https://github.com/user-attachments/assets/e9acc0b9-827b-46e3-9c8e-632fcc09c2a2" />
-
-
-
-
+## Processing Tabs
+- **RAW to EDI** — Reads raw Phoenix (`.MTH`/`.MTL`/`.TBL`/`.mpk`) or `.edi` files from **Data Input Folder**, applies despiking, curve smoothing & static-shift correction, exports `<Output Folder>/edi/` + integrated diagnostic QC plots (`qc_comparison/`, `qc_phase_tensor/`, `qc_static_shift/`), and displays 2D station points on the standard QGIS map canvas.
+- **Profile Lines** — Detects survey profile lines (bend- & far-point-tolerant auto-detection or single continuous survey line) and visualizes survey lines on the standard 2D QGIS map canvas.
+- **1D Inversion** — Runs skin-depth-limited 1D Smooth Occam Inversion and directly frames **QGIS 3D Map View** showing opaque 3D borehole columns beneath the 2D basemap surface.
+- **2D Inversion** — Runs skin-depth-limited 2D Laterally Constrained Occam Inversion (with user-defined **Maximum Iteration Step**) and renders continuous 3D vertical fence cross-sections in **QGIS 3D Map View**.
+- **3D Interpolation** — Builds a 3D RBF resistivity volume automatically clipped by **Minimum Bounding Geometry (MBG) $\cap$ Convex Hull**, exporting georeferenced **GeoTIFF (`.tif`) depth-slice rasters** (every `10`, `20`, `25`, `50` m or custom depths) and extruded 3D voxels.
+- **3D NLCG Inversion** — Runs the built-in iterative **3D Nonlinear Conjugate Gradient (NLCG)** inversion (auto-clipped by **MBG $\cap$ Convex Hull**, user-defined **Maximum Iteration Step**, **Covariance Smoothing (H/V)** & **Target RMS**) and exports georeferenced **GeoTIFF (`.tif`) depth-slice rasters** (every `10`, `20`, `25`, `50` m or custom depths) plus 3D voxels. Also supports importing external `.rho` models.

@@ -1,0 +1,24 @@
+[general]
+name=MapMT
+qgisMinimumVersion=3.22
+qgisMaximumVersion=3.99
+description=MapMT - Magnetotelluric Data Analysis & Modelling (QC, Survey Line Mapping, 1D/2D Occam Inversion, Clipped 3D Interpolation, 3D NLCG Inversion & GeoTIFF Depth Slices)
+version=2.9.0
+author=MapMT Geophysics Team
+email=support@mapmt.geophysics.org
+about=MapMT (Window Title: MapMT - Magnetotelluric Data Analysis & Modelling) provides a multi-tabbed QGIS dialog where each processing step runs independently:
+    • RAW to EDI — Raw Phoenix / EDI preprocessing, despiking, smoothing, Static Shift, integrated QC Plots (Raw vs. Smoothed, Phase Tensor, Static Shift) & traffic-light field quality MT station map (Good / Check / Re-record)
+    • Profile Lines — Bend- & far-point-tolerant survey line detection & 2D QGIS line survey visualization
+    • 1D Inversion — Skin-depth limited 1D Smooth Occam Inversion with direct 3D borehole columns in QGIS 3D Map View
+    • 2D Inversion — Skin-depth limited 2D LCI Occam Inversion (user-defined Maximum Iteration Step) with continuous 3D vertical fence curtains
+    • 3D Interpolation — 3D Resistivity Interpolation automatically clipped by Minimum Bounding Geometry & Convex Hull + GeoTIFF (.tif) depth-slice rasters
+    • 3D NLCG Inversion — Iterative 3D Nonlinear Conjugate Gradient inversion (auto-clipped by MBG & Convex Hull) + GeoTIFF (.tif) depth-slice rasters & .rho viewer
+tracker=https://github.com/mapmt/qgis-mapmt/issues
+repository=https://github.com/mapmt/qgis-mapmt
+hasProcessingProvider=no
+tags=geophysics,magnetotelluric,MT,inversion,3D,ModEM,GeoTIFF,Phoenix,EDI,subsurface,resistivity
+homepage=https://github.com/mapmt/qgis-mapmt
+category=Plugins
+icon=icon.png
+experimental=False
+deprecated=False
