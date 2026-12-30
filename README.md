@@ -3,35 +3,40 @@
 
 # MapMT
 MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. 
-The MapMT offers :
-Automated RAW data to EDI, Automated Smoothing and Data QC (tested by using PHOENIX equipment data)
-Automated Line Survey detection (to become an input for 2D inversion)
-1D Inversion (Occam), with 3D borehole 1D visualization
-2D Inversion (Occam), with 3D fence visualization
-3D interpolation (RBF) based on 1D inversion result (and/or) 2D inversion Result with depth slicing feature export as tiff
-3D Simplified NLCG Inversion, with 3D visualization, and also slicing depth feature export as .tiff
 
-# RAW DATA TO EDI FILES (Preprocessing)
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling. 
-<img width="569" height="711" alt="image" src="https://github.com/user-attachments/assets/e76d7815-e95d-4280-96c1-07620dbc6907" />
+The MapMT offers :
+
+1. Automated RAW data to EDI, Automated Smoothing and Data QC (tested by using PHOENIX equipment data)
+2. Automated Line Survey detection (to become an input for 2D inversion)
+3. 1D Inversion (Occam), with 3D borehole 1D visualization
+4. 2D Inversion (Occam), with 3D fence visualization
+5. 3D interpolation (RBF) based on 1D inversion result (and/or) 2D inversion Result with depth slicing feature export as tiff
+6. 3D Simplified NLCG Inversion, with 3D visualization, and also slicing depth feature export as .tiff
+
+# RAW DATA TO EDI FILES (Preprocessing steps)
+Automated RAW data to EDI, Automated Smoothing and Data QC  
+<img width="960" height="540" alt="Untitled presentation" src="https://github.com/user-attachments/assets/09e8b5c2-8fcb-4b8b-b5c2-b74f8cefa389" />
+<img width="960" height="540" alt="Untitled presentation (2)" src="https://github.com/user-attachments/assets/b4ee47cf-ddd9-4070-b2d1-1140f72e225a" />
+<img width="960" height="540" alt="Untitled presentation (3)" src="https://github.com/user-attachments/assets/1f96b6e5-d3ee-48b8-91bd-35b9e45d0771" />
+<img width="960" height="540" alt="Untitled presentation (4)" src="https://github.com/user-attachments/assets/b07dea4d-4f8d-4ea6-88ce-3c06f53493b6" />
 
 # Profile Lines Detection
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling. 
-<img width="564" height="709" alt="image" src="https://github.com/user-attachments/assets/f80a24cb-5179-42e3-8a06-a4789ef796fb" />
+Profile line survey automated detection as an input for 2D Inversion modelling. 
+<img width="960" height="540" alt="Untitled presentation (7)" src="https://github.com/user-attachments/assets/8cd82750-79d8-42ad-8a9b-8804fe1e3a4b" />
 
-# 1D Inversion Modelling
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling  
-<img width="569" height="712" alt="image" src="https://github.com/user-attachments/assets/226a0636-1e27-47d0-a87a-85bbb51eb848" />
+# 1D Inversion Modelling 
+1D inversion using  Occam Inversion try to find the smoothest layered resistivity model beneath each station that fits the observed MT sounding data.
+<img width="960" height="540" alt="Untitled presentation (5)" src="https://github.com/user-attachments/assets/9fbef179-1ac4-4369-81de-f1c98562f946" />
+<img width="960" height="540" alt="Untitled presentation (6)" src="https://github.com/user-attachments/assets/332cb4fb-067d-4c8a-b4b8-e7eef1048bd6" />
 
 # 2D Inversion Modelling
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling
-<img width="568" height="709" alt="image" src="https://github.com/user-attachments/assets/a25895ff-89e5-494a-824c-723cf6724c06" />
-
-# 3D Interpolation 
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling
-<img width="567" height="708" alt="image" src="https://github.com/user-attachments/assets/8e0d3c8f-42b6-4c0f-a028-e8aa2301eda1" />
+2D LCI Occam Inversion simultaneously inverts all stations along a profile line with vertical and horizontal smoothness constraints to produce a fast, continuous 2D subsurface resistivity section.
+<img width="960" height="540" alt="Untitled presentation (8)" src="https://github.com/user-attachments/assets/c176fa2a-35a0-42c9-8310-d7fd0e992345" />
 
 # 3D NLCG Inversion Modelling 
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling
-<img width="567" height="708" alt="image" src="https://github.com/user-attachments/assets/cb2387a4-826a-46f2-bc87-db107902d8ba" />
+3D NLCG (Nonlinear Conjugate Gradient) Inversion starts with a uniform 3D block of rock (initial model) and repeatedly adjusts the resistivity of every 3D cell or grid using gradient-based optimization and 3D covariance smoothing (horizontal and vertical) until the predicted MT responses match the field observations down to the target RMS misfit
+<img width="960" height="540" alt="MapMT (2)" src="https://github.com/user-attachments/assets/e9acc0b9-827b-46e3-9c8e-632fcc09c2a2" />
+
+
+
 
