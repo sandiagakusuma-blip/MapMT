@@ -2,9 +2,16 @@
 
 
 # MapMT
-MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling. 
+MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. 
+The MapMT offers :
+Automated RAW data to EDI, Automated Smoothing and Data QC (tested by using PHOENIX equipment data)
+Automated Line Survey detection (to become an input for 2D inversion)
+1D Inversion (Occam), with 3D borehole 1D visualization
+2D Inversion (Occam), with 3D fence visualization
+3D interpolation (RBF) based on 1D inversion result (and/or) 2D inversion Result with depth slicing feature export as tiff
+3D Simplified NLCG Inversion, with 3D visualization, and also slicing depth feature export as .tiff
 
-# RAW DATA TO EDI FILES 
+# RAW DATA TO EDI FILES (Preprocessing)
 MapMT - Magnetotelluric Data Analysis &amp; Modelling is a QGIS plugin intended for comprehensive Magnetotelluric (MT) processing workflow. Started from Smoothing and Data RAW Conversion to EDI files, Line Survey Detection, 1D Occam Inversion, 2D Occam Inversion (based on the Line Survey input), 3D interpolation based on 1D and 2D inversion, and 3D NLCG Inversion modelling. 
 <img width="569" height="711" alt="image" src="https://github.com/user-attachments/assets/e76d7815-e95d-4280-96c1-07620dbc6907" />
 
