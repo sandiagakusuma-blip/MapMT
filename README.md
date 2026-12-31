@@ -18,3 +18,25 @@ What MapMT offers :
 
 ## Installation
 **From ZIP (Recommended)**: Open **QGIS → Plugins → Manage and Install Plugins… → Install from ZIP**, select `MapMT.zip` on your directory, and click **Install Plugin**.
+
+## Documentations
+### 1. RAW to EDI
+> This is the preprocessing stage, in short it convert the RAW data to smmothed EDI FILES
+<img width="960" height="540" alt="MapMT" src="https://github.com/user-attachments/assets/d623b003-f165-4395-b604-6e26685b540b" />
+<img width="960" height="540" alt="MapMT (1)" src="https://github.com/user-attachments/assets/44e9e5eb-e435-476a-9b95-a3606d011d55" />
+<img width="960" height="540" alt="MapMT (2)" src="https://github.com/user-attachments/assets/5f16b8d3-aea2-4d64-93a9-1b921c1a61e7" />
+<img width="960" height="540" alt="MapMT (3)" src="https://github.com/user-attachments/assets/936b0caf-0a7c-4af1-8d95-965b918f12a0" />
+
+> Unfortunately i dont have a red/bad example of data observation
+
+### 2. Profile Lines
+> Automated line detection, that will be used for 2D inverse modelling, better to process each individual line of survey and rotate the impedance tensor to most dominant geological fault strike in the area.
+<img width="960" height="540" alt="MapMT (4)" src="https://github.com/user-attachments/assets/b9df1490-d816-4df4-bf2f-f2d35234c4dc" />
+
+### 3. 1D Inversion
+
+
+### 4. 2D Inversion
+### 5. 3D Interpolation
+### 6. 3D NLCG Inversion
+
