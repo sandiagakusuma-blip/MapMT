@@ -2,7 +2,7 @@
   <img width="412" height="353" alt="image" src="https://github.com/user-attachments/assets/c455752d-ec20-49cb-b1a3-439e7d108ff6" />
 </p>
 
-**MapMT** is a Comprehensive Workflow QGIS Plugin for Magnetotelluric Data Processing and Analysis tailored specifically for the automated fast processing, focussed on during field acquisition, w particularly in situations where access to advanced processing software, computational resources, or high-performance hardware is limited to conducting QC and processing data comprehensivly. 
+**MapMT** is a Comprehensive Workflow QGIS Plugin for Magnetotelluric Data Processing and Analysis tailored specifically for the automated fast processing, focussed on during field acquisition, especially in situations where access to advanced needed processing software, computational resources, or needed-hardware is limited to conducting QC and processing data comprehensivly. 
 
 >[!IMPORTANT]
 >The plugin is my fun personal experiment, tailored on my specific needs, has been tested in QGIS 3.34 LTS, and the data tested is RAW data output from Phoenix Manufacturer equipment.
