@@ -1,15 +1,20 @@
-# MapMT (`MapMT - Magnetotelluric Data Analysis & Modelling`)
+<p align="center">
+  <img width="412" height="353" alt="image" src="https://github.com/user-attachments/assets/c455752d-ec20-49cb-b1a3-439e7d108ff6" />
+</p>
 
-**MapMT** registers a clean **`MapMT`** toolbar button in QGIS opening the **`MapMT - Magnetotelluric Data Analysis & Modelling`** multi-tabbed dialog, with standard 2D QGIS map visualization for station/survey layout, **GeoTIFF (`.tif`) depth-slice rasters**, and direct **QGIS 3D Map View** visualization for 1D, 2D, and 3D subsurface resistivity models.
+**MapMT** is a Comprehensive Workflow QGIS Plugin for Magnetotelluric Data Processing and Analysis tailored specifically for the automated fast processing, focussed on during field acquisition, w particularly in situations where access to advanced processing software, computational resources, or high-performance hardware is limited to conducting QC and processing data comprehensivly. 
 
-## Installation
-1. **From ZIP (Recommended)**: Open **QGIS → Plugins → Manage and Install Plugins… → Install from ZIP**, select `MapMT.zip`, and click **Install Plugin**.
-2. **One-Click Script**: Run `install_to_qgis.bat` to copy `MapMT/` directly to `%APPDATA%\QGIS\QGIS3\profiles\default\python\plugins\MapMT`, then enable **MapMT** in the Plugin Manager.
+>[!IMPORTANT]
+>The plugin is my fun personal experiment, tailored on my specific needs, has been tested in QGIS 3.34 LTS, and the data tested is RAW data output from Phoenix Manufacturer equipment.
 
 ## Processing Tabs
-- **RAW to EDI** — Reads raw Phoenix (`.MTH`/`.MTL`/`.TBL`/`.mpk`) or `.edi` files from **Data Input Folder**, applies despiking, curve smoothing & static-shift correction, exports `<Output Folder>/edi/` + integrated diagnostic QC plots (`qc_comparison/`, `qc_phase_tensor/`, `qc_static_shift/`), and displays 2D station points on the standard QGIS map canvas.
-- **Profile Lines** — Detects survey profile lines (bend- & far-point-tolerant auto-detection or single continuous survey line) and visualizes survey lines on the standard 2D QGIS map canvas.
-- **1D Inversion** — Runs skin-depth-limited 1D Smooth Occam Inversion and directly frames **QGIS 3D Map View** showing opaque 3D borehole columns beneath the 2D basemap surface.
-- **2D Inversion** — Runs skin-depth-limited 2D Laterally Constrained Occam Inversion (with user-defined **Maximum Iteration Step**) and renders continuous 3D vertical fence cross-sections in **QGIS 3D Map View**.
-- **3D Interpolation** — Builds a 3D RBF resistivity volume automatically clipped by **Minimum Bounding Geometry (MBG) $\cap$ Convex Hull**, exporting georeferenced **GeoTIFF (`.tif`) depth-slice rasters** (every `10`, `20`, `25`, `50` m or custom depths) and extruded 3D voxels.
-- **3D NLCG Inversion** — Runs the built-in iterative **3D Nonlinear Conjugate Gradient (NLCG)** inversion (auto-clipped by **MBG $\cap$ Convex Hull**, user-defined **Maximum Iteration Step**, **Covariance Smoothing (H/V)** & **Target RMS**) and exports georeferenced **GeoTIFF (`.tif`) depth-slice rasters** (every `10`, `20`, `25`, `50` m or custom depths) plus 3D voxels. Also supports importing external `.rho` models.
+What MapMT offers : 
+- **RAW to EDI** — Reads raw Phoenix (`.MTH`/`.MTL`/`.TBL`/`.mpk`) or `.edi` files from **Data Input Folder**, provides despiking, curve smoothing & static-shift correction features, exports `<Output Folder>/edi/` + integrated diagnostic QC plots (`qc_comparison/`, `qc_phase_tensor/`, `qc_static_shift/`), and displays 2D station points on the QGIS main map canvas. It primarily provides an automated and fast workflow for the essential pre-processing steps required to prepare raw data for further processing and analysis. Impedance tensor rotation is also incorporated as one of the available processing features here.
+- **Profile Lines** — Detects survey profile lines (bend- & far-point-tolerant auto-detection or single continuous survey line) and visualizes survey lines on the standard QGIS main map canvas, used as input for 2D Inversion step.
+- **1D Inversion** — Runs skin-depth-limited 1D Smooth Occam Inversion and directly visualize the result on **QGIS 3D Map View** showing opaque 3D borehole columns.
+- **2D Inversion** — Runs skin-depth-limited 2D Laterally Constrained Occam Inversion and renders continuous 3D vertical fence cross-sections in **QGIS 3D Map View**.
+- **3D Interpolation** — Builds a 3D RBF resistivity volume automatically clipped by **Minimum Bounding Geometry (MBG) $\cap$ Convex Hull**, exporting georeferenced **GeoTIFF (`.tif`) depth-slice rasters** and extruded 3D voxels. This feature is intended for cases where 3D inversion is not required, allowing users to generate 3D visualizations based on 1D and/or 2D inversion results. It also provides greater flexibility in applying impedance tensor rotation at other processing stage, depending on the specific requirements of the analysis.
+- **3D NLCG Inversion** — Runs the built-in iterative **3D Nonlinear Conjugate Gradient (NLCG)** inversion and exports georeferenced **GeoTIFF (`.tif`) depth-slice rasters** (every predetermined depth or custom depths) plus 3D voxels. 
+
+## Installation
+**From ZIP (Recommended)**: Open **QGIS → Plugins → Manage and Install Plugins… → Install from ZIP**, select `MapMT.zip` on your directory, and click **Install Plugin**.
