@@ -13,7 +13,7 @@ What MapMT offers :
 - **Profile Lines** — Detects survey profile lines (bend- & far-point-tolerant auto-detection or single continuous survey line) and visualizes survey lines on the standard QGIS main map canvas, used as input for 2D Inversion step.
 - **1D Inversion** — Runs skin-depth-limited 1D Smooth Occam Inversion and directly visualize the result on **QGIS 3D Map View** showing opaque 3D borehole columns.
 - **2D Inversion** — Runs skin-depth-limited 2D Laterally Constrained Occam Inversion and renders continuous 3D vertical fence cross-sections in **QGIS 3D Map View**.
-- **3D Interpolation** — Builds a 3D RBF resistivity volume automatically clipped by **Minimum Bounding Geometry (MBG) $\cap$ Convex Hull**, exporting georeferenced **GeoTIFF (`.tif`) depth-slice rasters** and extruded 3D voxels. This feature is intended for cases where 3D inversion is not required, allowing users to generate 3D visualizations based on 1D and/or 2D inversion results. It also provides greater flexibility in applying impedance tensor rotation at other processing stage, depending on the specific requirements of the analysis.
+- **3D Interpolation** — Builds a 3D RBF resistivity model, exporting georeferenced **GeoTIFF (`.tif`) depth-slice rasters** and extruded 3D voxels. This feature is intended for cases where 3D inversion is not required, allowing users to generate 3D visualizations based on 1D and/or 2D inversion results. It also provides greater flexibility in applying impedance tensor rotation at other processing stage, depending on the specific requirements of the analysis.
 - **3D NLCG Inversion** — Runs the built-in iterative **3D Nonlinear Conjugate Gradient (NLCG)** inversion and exports georeferenced **GeoTIFF (`.tif`) depth-slice rasters** (every predetermined depth or custom depths) plus 3D voxels. 
 
 ## Installation
@@ -34,9 +34,13 @@ What MapMT offers :
 <img width="960" height="540" alt="MapMT (4)" src="https://github.com/user-attachments/assets/b9df1490-d816-4df4-bf2f-f2d35234c4dc" />
 
 ### 3. 1D Inversion
-
+> The 1D inversion uses the Occam smooth inversion method with skin depth limitation calculation of model depth. The n_layers input controls the vertical mesh resolution (a higher value gives finer, smoother-looking depth steps, while a lower value gives a coarser mesh). The impedance error floor sets the minimum assumed data uncertainty and effectively controls how tightly the model fits the observed curve: a lower error floor forces a tighter fit (use only when data is clean), while a higher error floor relaxes the fit (better for noisy data).
+<img width="960" height="540" alt="MapMT (6)" src="https://github.com/user-attachments/assets/9508c1e4-cf96-4ea8-80bc-b94bc9621a6f" />
 
 ### 4. 2D Inversion
-### 5. 3D Interpolation
+> The 2D inversion uses a Laterally Constrained Occam Inversion (LCI) method with the model depth automatically limited by the skin-depth equation. The n_layers input controls the vertical mesh resolution (a higher value gives finer, smoother-looking depth steps, while a lower value gives a coarser mesh). The maximum iteration step sets the upper limit on iterations, and the inversion stops early once it reaches the target RMS or when RMS improvement falls below 0.005."
+<img width="960" height="540" alt="MapMT (7)" src="https://github.com/user-attachments/assets/1297a120-1e09-4dfa-92b2-85e74bffba8e" />
+
 ### 6. 3D NLCG Inversion
+<img width="960" height="540" alt="MapMT (8)" src="https://github.com/user-attachments/assets/65360200-5507-44f4-995b-0ff065b5b75e" />
 
